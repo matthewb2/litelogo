@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; script-src 'self'; connect-src 'self' ws://localhost:*;" />
+    <title>LiteLogo</title>
+  </head>
+  <body>
+    <div id="app">
+      <header id="top-toolbar" class="top-toolbar"></header>
+      <div class="workspace" id="workspace">
+        <aside id="right-inspector" class="side-panel side-left"></aside>
+        <main class="center-pane">
+          <div class="canvas-header">
+            <div class="canvas-title">아트보드 <span class="muted">512 × 512</span></div>
+            <div id="canvas-meta" class="canvas-meta"></div>
+          </div>
+          <div id="canvas-viewport" class="canvas-viewport">
+            <div class="canvas-viewport-inner">
+              <div id="artboard" class="artboard"></div>
+            </div>
+          </div>
+          <div class="canvas-footer">
+            <span class="muted">휠: 이동 · Ctrl+휠: 확대/축소 · 배경 드래그: 이동 · 도형 클릭: 선택/편집</span>
+          </div>
+        </main>
+        <aside id="left-sidebar" class="side-panel side-right"></aside>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

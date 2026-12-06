@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <clipPath id="bulb-clip">
+      <path d="M256,64 C135,64 76,120 76,225 C76,305 112,338 158,354 C174,360 182,370 185,384 L327,384 C330,370 338,360 354,354 C400,338 436,305 436,225 C436,120 377,64 256,64 Z" />
+    </clipPath>
+  </defs>
+
+  
+  <g id="bulb-glass" clip-path="url(#bulb-clip)">
+    
+    <path d="M256,64 C135,64 76,120 76,225 C76,305 112,338 158,354 C174,360 182,370 185,384 L327,384 C330,370 338,360 354,354 C400,338 436,305 436,225 C436,120 377,64 256,64 Z" fill="#FDE068" />
+    
+    
+    <path d="M160,64 C95,90 76,155 76,225 C76,305 112,338 158,354 C174,360 182,370 185,384 L220,384 C205,345 112,315 112,225 C112,150 125,95 160,64 Z" fill="#F6C84C" />
+    
+    
+    <path d="M325,98 C355,88 395,115 412,165 C426,205 426,245 414,272 C405,290 385,282 388,262 C394,225 385,175 340,138 C312,115 310,103 325,98 Z" fill="#FFF099" opacity="0.75" />
+    
+    
+    <circle cx="395" cy="292" r="14" fill="#FFF099" opacity="0.75" />
+  </g>
+
+  
+  <g id="filament" fill="none" stroke="#F3A638" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M232,384 L232,332 C175,332 148,292 162,272 C175,252 212,275 232,312 C252,338 282,340 302,320 C328,294 348,225 328,205 C312,188 282,208 274,248 C268,278 274,335 274,384" />
+  </g>
+
+  
+  <g id="face">
+    
+    <g id="eye-left" transform="translate(206, 174)">
+      <ellipse cx="0" cy="0" rx="14" ry="15" fill="#634732" />
+      <circle cx="-4" cy="-5" r="5" fill="#FFFFFF" />
+      <circle cx="4" cy="4" r="2.2" fill="#FFFFFF" />
+    </g>
+
+    
+    <g id="eye-right" transform="translate(296, 174)">
+      <ellipse cx="0" cy="0" rx="14" ry="15" fill="#634732" />
+      <circle cx="-4" cy="-5" r="5" fill="#FFFFFF" />
+      <circle cx="4" cy="4" r="2.2" fill="#FFFFFF" />
+    </g>
+
+    
+    <ellipse cx="171" cy="182" rx="13" ry="10.5" fill="#F29568" />
+    <ellipse cx="331" cy="182" rx="13" ry="10.5" fill="#F29568" />
+
+    
+    <path d="M241,170 C241,182 261,182 261,170" fill="none" stroke="#634732" stroke-width="4.5" stroke-linecap="round" />
+    <ellipse cx="251" cy="188" rx="6" ry="2.2" fill="#E8C246" opacity="0.6" />
+  </g>
+
+  
+  <g id="bulb-base">
+    
+    <path d="M206,422 C206,442 226,452 256,452 C286,452 306,442 306,422 Z" fill="#9BC9EA" />
+    <path d="M225,438 C242,443 270,443 287,438" fill="none" stroke="#BBE0F7" stroke-width="3" stroke-linecap="round" />
+
+    
+    <path d="M178,382 C172,382 169,388 171,396 L175,414 C177,422 183,426 192,426 L320,426 C329,426 335,422 337,414 L341,396 C343,388 340,382 334,382 Z" fill="#A5D2F2" />
+
+    
+    <path d="M174,398 Q256,408 338,398" fill="none" stroke="#88BBE0" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M179,412 Q256,422 333,412" fill="none" stroke="#88BBE0" stroke-width="4.5" stroke-linecap="round" />
+  </g>
+</svg>
